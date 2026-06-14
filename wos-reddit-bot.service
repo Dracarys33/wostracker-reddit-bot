@@ -1,0 +1,15 @@
+[Unit]
+Description=WOS Tracker Reddit Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/wos-reddit-bot
+ExecStart=/opt/wos-reddit-bot/venv/bin/python bot.py
+Restart=always
+RestartSec=15
+EnvironmentFile=/opt/wos-reddit-bot/.env
+
+[Install]
+WantedBy=multi-user.target

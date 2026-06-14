@@ -1,0 +1,10 @@
+[
+  { "state_number": 1,    "open_date": "2023-02-08" },
+  { "state_number": 100,  "open_date": "2023-04-15" },
+  { "state_number": 500,  "open_date": "2023-09-20" },
+  { "state_number": 1000, "open_date": "2024-02-01" },
+  { "state_number": 2000, "open_date": "2024-08-10" },
+  { "state_number": 3000, "open_date": "2025-02-01" },
+  { "state_number": 4000, "open_date": "2025-08-01" },
+  { "state_number": 4500, "open_date": "2026-01-15" }
+]

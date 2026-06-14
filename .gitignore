@@ -1,0 +1,7 @@
+.env
+venv/
+replied.json
+*.log
+__pycache__/
+*.pyc
+*.pyo
