@@ -88,7 +88,7 @@ Hey! **{state}** doesn't look like a valid state number (must be between 1 and 9
 ERROR_REPLY = """\
 Hey! Something went wrong looking up **State {state}**. Try the full tool directly:
 
-[→ WOS Tracker — State {state}](https://wostracker.com/timeline/{state})
+[→ WOS Tracker — State {state}](https://wostracker.com/state/{state})
 
 ---
 *I'm a bot. Summon me with* `u/WOSTrackerBot [state number]`
@@ -138,7 +138,7 @@ def format_reply(state: int, info: dict) -> str:
         f"{hero_line}"
         f"{pet_line}\n\n"
         f"{next_line}\n\n"
-        f"[→ Full details for State {state}](https://wostracker.com/timeline/{state})"
+        f"[→ Full details for State {state}](https://wostracker.com/state/{state})"
         f"{fallback_note}\n\n"
         f"---\n"
         f"*I'm a bot. Summon me with* `u/WOSTrackerBot [state number]`"

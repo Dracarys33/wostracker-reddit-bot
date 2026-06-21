@@ -23,7 +23,7 @@ u/WOSTrackerBot 4269
 
 **Next milestone:** FC9–10 unlocks at Day 500 (~273 days away)
 
-→ Full timeline for State 4269 (https://wostracker.com/timeline/4269)
+→ Full timeline for State 4269 (https://wostracker.com/state/4269)
 
 ---
 *I'm a bot. Summon me with* `u/WOSTrackerBot [state number]`
